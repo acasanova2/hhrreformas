@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+
+<html data-lt-installed="true" lang="es" style="scroll-behavior: smooth;"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}@keyframes bounce-subtle{0%,100%{transform:translateY(0);}50%{transform:translateY(-5px);}} .hide-scrollbar::-webkit-scrollbar { display: none; } .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"on-primary":"#ffffff","on-primary-fixed-variant":"#7e2b13","surface":"#fbf9f8","on-secondary-container":"#556679","inverse-surface":"#303030","error":"#ba1a1a","on-primary-fixed":"#3b0900","secondary":"#4f6073","inverse-primary":"#ffb5a0","primary-container":"#ba573c","on-secondary":"#ffffff","secondary-container":"#d2e4fb","surface-container-high":"#eae8e7","tertiary-fixed":"#ebe2c8","on-surface-variant":"#56423d","primary-fixed-dim":"#ffb5a0","surface-container-highest":"#e4e2e2","surface-dim":"#dbd9d9","outline":"#89726c","primary-fixed":"#ffdbd1","outline-variant":"#dcc0b9","on-secondary-fixed":"#0b1d2d","surface-container-lowest":"#ffffff","on-tertiary-container":"#fffbff","surface-variant":"#e4e2e2","tertiary":"#615c47","surface-container-low":"#f5f3f3","on-tertiary-fixed-variant":"#4c4733","on-tertiary":"#ffffff","error-container":"#ffdad6","on-tertiary-fixed":"#1f1c0b","surface-bright":"#fbf9f8","on-secondary-fixed-variant":"#38485a","background":"#fbf9f8","on-error-container":"#93000a","on-surface":"#1b1c1c","on-background":"#1b1c1c","surface-tint":"#9d4228","on-primary-container":"#fffbff","secondary-fixed":"#d2e4fb","inverse-on-surface":"#f2f0f0","primary":"#9a4026","secondary-fixed-dim":"#b7c8de","on-error":"#ffffff","surface-container":"#efeded","tertiary-container":"#7b745e","tertiary-fixed-dim":"#cec6ad"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"base":"8px","margin-desktop":"48px","gutter":"24px","container-max":"1280px","margin-mobile":"16px","section-gap":"120px"},"fontFamily":{"headline-sm":["Montserrat"],"display-lg-mobile":["Montserrat"],"body-lg":["Inter"],"display-lg":["Montserrat"],"headline-md":["Montserrat"],"body-md":["Inter"],"label-md":["Inter"]},"fontSize":{"headline-sm":["24px",{"lineHeight":"32px","fontWeight":"600"}],"display-lg-mobile":["32px",{"lineHeight":"40px","letterSpacing":"-0.01em","fontWeight":"700"}],"body-lg":["18px",{"lineHeight":"28px","fontWeight":"400"}],"display-lg":["48px",{"lineHeight":"56px","letterSpacing":"-0.02em","fontWeight":"700"}],"headline-md":["32px",{"lineHeight":"40px","fontWeight":"600"}],"body-md":["16px",{"lineHeight":"24px","fontWeight":"400"}],"label-md":["14px",{"lineHeight":"20px","letterSpacing":"0.05em","fontWeight":"600"}]}}}}</script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;family=Montserrat:wght@100..900&amp;display=swap" rel="stylesheet"/></head><body class="bg-surface font-body-md text-on-surface"><header class="fixed top-0 w-full z-50 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(26,43,60,0.04)]"><div class="h-20 max-w-container-max mx-auto px-margin-mobile lg:px-margin-desktop flex items-center justify-between"><div class="flex items-center gap-4"><span class="hidden lg:block font-headline-sm text-headline-sm text-primary uppercase tracking-tight">HHR Reformas</span></div><nav class="hidden xl:flex items-center gap-6 mr-8" data-active-classes="text-primary font-bold"><a aria-current="page" class="transition-colors text-primary font-bold" data-path="inicio" href="#inicio">INICIO</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" data-path="reformas-integrales" href="#reformas">REFORMAS</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" data-path="cocinas" href="#cocinas">COCINAS</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" data-path="banos" href="#banos">BAÑOS</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" data-path="pintura" href="#pintura">PINTURA</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" data-path="proyectos" href="#proyectos">PROYECTOS</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" data-path="resenas" href="#resenas">RESEÑAS</a></nav><div class="flex items-center gap-6"><div class="hidden md:flex flex-col flex-grow items-center flex-shrink-0"><span class="text-[12px] font-label-md text-on-surface-variant leading-none">Llámanos ahora</span><a class="font-bold text-on-surface hover:text-primary transition-colors tracking-wide whitespace-nowrap text-[14px]" href="tel:+34645685633">+34 645 685 633</a></div><a class="bg-primary text-on-primary px-6 py-3 rounded-DEFAULT font-label-md text-label-md uppercase tracking-wider hover:bg-primary-container transition-all shadow-[0_4px_20px_rgba(154,64,38,0.15)] inline-block" href="#contacto">Pide presupuesto</a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-20 bg-surface"><div class="flex flex-col w-full">
+<!-- Hero Section -->
+<section class="relative w-full min-h-[90vh] flex items-center justify-center -mt-20 overflow-hidden" id="inicio">
+<div class="absolute inset-0 z-0 bg-surface">
+<img alt="Reforma en Barcelona" class="w-full h-full object-cover object-center opacity-90 scale-105 animate-[pulse_20s_ease-in-out_infinite] origin-center mix-blend-multiply" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDDyk_BAXlBNXvbeiC1MAmKQUz1r5d918x9VKoR7w_GG4CZNGXayfd0TShcJKpX5cnPLGdyBUoSgGoAJ7LpZWwvsWqt2ta9-QFd7eyt2A2DjbeFDTxEtg7ssqU4puauffzbrwl2zWsF_BQkCRbMj0ypS-JMvYiFJtbqf8enRbXist1aify5PJwsOrBqKe1HO2LTsw7lEXXJjwxY8iyJYbY6rzsKEfIIFQu9iiJJemefSas55jijg73JHQ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-highest via-surface/80 to-surface/40"></div>
+</div>
+<div class="relative z-10 max-w-container-max mx-auto px-margin-mobile lg:px-margin-desktop w-full pt-32 pb-16">
+<div class="max-w-3xl flex flex-col items-start gap-8">
+<div class="inline-flex items-center gap-2 px-4 py-2 bg-surface-container/80 backdrop-blur-md rounded-full shadow-sm">
+<span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+<span class="font-label-md text-label-md text-on-surface uppercase tracking-widest text-[12px]">Barcelona y Área Metropolitana</span>
+</div>
+<h1 class="font-display-lg-mobile lg:font-display-lg text-display-lg-mobile lg:text-display-lg text-on-surface">
+          Reformamos tu hogar con más de <span class="text-primary italic font-serif">10 años</span> de experiencia en Barcelona.
+        </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl leading-relaxed border-l-4 border-outline-variant pl-6">
+          Transformamos espacios con calidad, confianza y compromiso en cada detalle de tu reforma. Diseñamos para vivir, construimos para durar.
+        </p>
+<div class="flex flex-col sm:flex-row items-center gap-4 w-full sm:w-auto mt-4">
+<a class="w-full sm:w-auto bg-primary text-on-primary px-8 py-4 rounded-DEFAULT font-label-md text-label-md uppercase tracking-wider hover:bg-primary-container transition-all shadow-[0_4px_20px_rgba(154,64,38,0.2)] hover:-translate-y-1 active:translate-y-0 group flex items-center justify-center gap-2" href="#contacto">
+            Pedir presupuesto gratis
+            <span class="material-symbols-outlined text-[20px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+<a class="w-full sm:w-auto bg-transparent border-2 border-on-secondary-fixed text-on-secondary-fixed px-8 py-4 rounded-DEFAULT font-label-md text-label-md uppercase tracking-wider hover:bg-on-secondary-fixed hover:text-surface transition-all shadow-sm flex items-center justify-center" href="#proyectos">
+            Ver proyectos
+          </a>
+</div>
+</div>
+</div>
+<div class="absolute bottom-0 left-0 w-full h-32 bg-gradient-to-b from-transparent to-surface z-10 pointer-events-none"></div>
+</section>
+<!-- Trust Bar -->
+<section class="w-full bg-surface relative z-20 -mt-8 pb-16">
+<div class="max-w-container-max mx-auto px-margin-mobile lg:px-margin-desktop">
+<div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-6 md:gap-8 bg-surface-container-lowest p-8 rounded-2xl shadow-[0_8px_30px_rgba(26,43,60,0.06)] border border-outline-variant/20 relative overflow-hidden">
+<div class="flex flex-col items-center justify-center text-center gap-2 group">
+<div class="w-12 h-12 rounded-full bg-tertiary-fixed flex items-center justify-center text-on-tertiary-fixed group-hover:scale-110 transition-transform duration-500">
+<span class="material-symbols-outlined text-[24px]">workspace_premium</span>
+</div>
+<span class="font-headline-sm text-headline-sm text-on-surface">10+</span>
+<span class="font-label-md text-label-md text-on-surface-variant uppercase text-[11px] tracking-widest">Años Exp.</span>
+</div>
+<div class="flex flex-col items-center justify-center text-center gap-2 group">
+<div class="w-12 h-12 rounded-full bg-tertiary-fixed flex items-center justify-center text-on-tertiary-fixed group-hover:scale-110 transition-transform duration-500">
+<span class="material-symbols-outlined text-[24px]">architecture</span>
+</div>
+<span class="font-headline-sm text-headline-sm text-on-surface">500+</span>
+<span class="font-label-md text-label-md text-on-surface-variant uppercase text-[11px] tracking-widest">Proyectos</span>
+</div>
+<div class="flex flex-col items-center justify-center text-center gap-2 group">
+<div class="w-12 h-12 rounded-full bg-tertiary-fixed flex items-center justify-center text-on-tertiary-fixed group-hover:scale-110 transition-transform duration-500">
+<span class="material-symbols-outlined text-[24px]">verified</span>
+</div>
+<span class="font-headline-sm text-headline-sm text-on-surface">100%</span>
+<span class="font-label-md text-label-md text-on-surface-variant uppercase text-[11px] tracking-widest">Garantizado</span>
+</div>
+<div class="flex flex-col items-center justify-center text-center gap-2 group">
+<div class="w-12 h-12 rounded-full bg-tertiary-fixed flex items-center justify-center text-on-tertiary-fixed group-hover:scale-110 transition-transform duration-500">
+<span class="material-symbols-outlined text-[24px]">shield</span>
+</div>
+<span class="font-headline-sm text-[20px] font-semibold text-on-surface">Total</span>
+<span class="font-label-md text-label-md text-on-surface-variant uppercase text-[11px] tracking-widest">Seguro RC</span>
+</div>
+<div class="col-span-2 md:col-span-4 lg:col-span-1 flex flex-col items-center justify-center text-center gap-2 group border-t lg:border-t-0 lg:border-l border-outline-variant/30 pt-6 lg:pt-0 lg:pl-6">
+<div class="flex gap-1 text-[#fbbc04]"><span class="material-symbols-outlined" style='font-variation-settings: "FILL" 1;'>star</span><span class="material-symbols-outlined" style='font-variation-settings: "FILL" 1;'>star</span><span class="material-symbols-outlined" style='font-variation-settings: "FILL" 1;'>star</span><span class="material-symbols-outlined" style='font-variation-settings: "FILL" 1;'>star_half</span><span class="material-symbols-outlined">star</span></div>
+<span class="font-headline-sm text-[20px] font-semibold text-on-surface">3,7/5</span>
+<span class="font-label-md text-label-md text-on-surface-variant uppercase text-[11px] tracking-widest flex items-center gap-1">
+<img alt="Google" class="w-4 h-4" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD19Rn2QqGDsnBisMFXLmlC36T-FlE_zCBBpefIEXioTi9QLxu2iSvipmnkUOeRjY_QPd8tKfnTBGCX8bWoHNiL1yPajy8FGTMWjVF6KiflW0LZWMzVNv7kH1-VjIs04xIArx1TuIAD2dtsrtDTNx9t9BmTyHgG0GjVRGWR12JsIzEe0gA8QbLUlVVYIW6LWzXiBb1_sf16DocYw63mnW1lqX-VljOk6SmeIUgTJooPyZjIjRO3wjdfMg"/> Reseñas
+          </span>
+</div>
+</div>
+</div>
+</section>
+<!-- Services Section -->
+<section class="w-full py-section-gap bg-surface-container-low relative overflow-hidden" id="reformas">
+<div class="absolute top-0 right-0 w-1/3 h-full bg-tertiary-fixed/30 -skew-x-12 translate-x-1/2 pointer-events-none"></div>
+<div class="max-w-container-max mx-auto px-margin-mobile lg:px-margin-desktop relative z-10">
+<div class="flex flex-col md:flex-row justify-between items-end gap-8 mb-16">
+<div class="max-w-2xl">
+<span class="font-label-md text-label-md text-primary uppercase tracking-[0.2em] mb-4 block">Nuestra Especialidad</span>
+<h2 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-on-surface">
+            Servicios a Medida
+          </h2>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+<!-- Service 1 -->
+<div class="group bg-surface-container-lowest rounded-xl p-8 shadow-sm hover:shadow-[0_10px_40px_rgba(26,43,60,0.08)] transition-all duration-300 flex flex-col h-full border border-transparent hover:border-outline-variant/30 relative overflow-hidden">
+<div class="w-16 h-16 rounded-xl bg-secondary-container text-on-secondary-container flex items-center justify-center mb-6 group-hover:-translate-y-2 transition-transform duration-300">
+<span class="material-symbols-outlined text-[32px] font-light">home_work</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-4 group-hover:text-primary transition-colors">Reformas Integrales</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-8 flex-grow">
+            Transformación completa de su vivienda. Coordinamos todos los oficios para un resultado impecable y sin estrés.
+          </p>
+<a class="font-label-md text-label-md text-on-surface uppercase tracking-wider flex items-center gap-2 group-hover:text-primary transition-colors self-start mt-auto" href="#proyectos">
+            Ver más <span class="material-symbols-outlined text-[18px]">east</span>
+</a>
+<div class="absolute -bottom-4 -right-4 w-32 h-32 bg-secondary-container/20 rounded-full blur-2xl group-hover:bg-secondary-container/40 transition-colors"></div>
+</div>
+<!-- Service 2 -->
+<div class="group bg-surface-container-lowest rounded-xl p-8 shadow-sm hover:shadow-[0_10px_40px_rgba(26,43,60,0.08)] transition-all duration-300 flex flex-col h-full border border-transparent hover:border-outline-variant/30 relative overflow-hidden">
+<div class="w-16 h-16 rounded-xl bg-tertiary-fixed text-on-tertiary-fixed flex items-center justify-center mb-6 group-hover:-translate-y-2 transition-transform duration-300">
+<span class="material-symbols-outlined text-[32px] font-light">countertops</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-4 group-hover:text-primary transition-colors">Cocinas de Diseño</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-8 flex-grow">
+            Creamos el corazón de su hogar. Diseño funcional, materiales premium y acabados que inspiran.
+          </p>
+<a class="font-label-md text-label-md text-on-surface uppercase tracking-wider flex items-center gap-2 group-hover:text-primary transition-colors self-start mt-auto" href="#cocinas">
+            Ver más <span class="material-symbols-outlined text-[18px]">east</span>
+</a>
+</div>
+<!-- Service 3 -->
+<div class="group bg-surface-container-lowest rounded-xl p-8 shadow-sm hover:shadow-[0_10px_40px_rgba(26,43,60,0.08)] transition-all duration-300 flex flex-col h-full border border-transparent hover:border-outline-variant/30 relative overflow-hidden">
+<div class="w-16 h-16 rounded-xl bg-primary-fixed text-on-primary-fixed flex items-center justify-center mb-6 group-hover:-translate-y-2 transition-transform duration-300">
+<span class="material-symbols-outlined text-[32px] font-light">bathtub</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-4 group-hover:text-primary transition-colors">Renovación de Baños</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-8 flex-grow">
+            Oasis de relajación. Optimizamos el espacio combinando estética moderna con la máxima funcionalidad.
+          </p>
+<a class="font-label-md text-label-md text-on-surface uppercase tracking-wider flex items-center gap-2 group-hover:text-primary transition-colors self-start mt-auto" href="#banos">
+            Ver más <span class="material-symbols-outlined text-[18px]">east</span>
+</a>
+</div>
+<!-- Service 4 -->
+<div class="group bg-surface-container-lowest rounded-xl p-8 shadow-sm hover:shadow-[0_10px_40px_rgba(26,43,60,0.08)] transition-all duration-300 flex flex-col h-full border border-transparent hover:border-outline-variant/30 relative overflow-hidden">
+<div class="w-16 h-16 rounded-xl bg-surface-container-highest text-on-surface flex items-center justify-center mb-6 group-hover:-translate-y-2 transition-transform duration-300">
+<span class="material-symbols-outlined text-[32px] font-light">format_paint</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-4 group-hover:text-primary transition-colors">Pintura y Acabados</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-8 flex-grow">
+            El toque final que transforma. Técnicas decorativas, alisado de paredes y materiales de alta durabilidad.
+          </p>
+<a class="font-label-md text-label-md text-on-surface uppercase tracking-wider flex items-center gap-2 group-hover:text-primary transition-colors self-start mt-auto" href="#pintura">
+            Ver más <span class="material-symbols-outlined text-[18px]">east</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- Cocinas Section Placeholder -->
+<section class="w-full py-section-gap bg-surface relative overflow-hidden" id="cocinas">
+<div class="max-w-container-max mx-auto px-margin-mobile lg:px-margin-desktop text-center">
+<div class="w-20 h-20 mx-auto rounded-full bg-tertiary-fixed text-on-tertiary-fixed flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-[40px] font-light">countertops</span>
+</div>
+<h2 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-on-surface mb-4">Cocinas de Diseño</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto mb-8">Diseño funcional, materiales premium y acabados que inspiran. Descubra nuestras soluciones para cocinas.</p>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<div class="bg-surface-container-lowest h-64 rounded-xl overflow-hidden border border-outline-variant/30"><img alt="Cocina de diseño" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAaXDVNBllKgCPApp1-3-KqnLzxD6C9OnNBAOpMLnQxFM1mvmqICEQhEoqUcmrrqEqnljHTuI5YFy8V-nt_0YUOhIWqLQfaIIdVtMqz_goZu9TG0k_L7WKKQehlFfRqJ5hzF3MbDHajTX0piM9MBxPD6MBCo_zcUdnNhZyNmigSL8VQueEf4UHnH9-HRvlUyxCp0Ni5deW0StoqfOJVuaZ0JOoR8FwPRp0U6WfAhTRJ_C_Rz5Uu8jbZdWwzqe8FfEbX5hs"/></div>
+<div class="bg-surface-container-lowest h-64 rounded-xl flex items-center justify-center border border-outline-variant/30 text-on-surface-variant font-label-md"><img alt="Cocina de diseño" class="w-full h-full object-cover rounded-xl" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA6JB3sEbhRTe-cRqoHV8SqBv8rog7kpl5Z_f53ch9xNPweAeyfAU770hk4Vl4PNxJDVMuy-uPzEkQSs_KvIL5ywPY3-_rMOG_xP7aSlzkI2NYLkTxEyNsV8GhQtdG3fcxNJxxp31cEoPCaOVLrvHWYBpt_pbpwZJqw91U27QAuCN2XICTIL1dtlu1Glj4RdsP_ab5NygypnPn8D9dke0pDjFWD1tMleZRY1pLqp4-9whPHjLiZDIjrrmhmH9e6gX-NtSU"/></div>
+<div class="bg-surface-container-lowest h-64 rounded-xl border border-outline-variant/30"><img alt="Cocina de diseño" class="w-full h-full object-cover rounded-xl" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDZc9n-wYwOdOoTyH2blcqaw9GEdjBeP_xWEIbi_w_izkuECbAg0patz_F9STJlZsSKWGmftMXwcvnIitlWCzP-flbPhwf85YrJ9O2kJ0DR0lGT7whCx4133PX7bbKbPS8pj0qC0iF87EeSmzqDAHTq7W2PygpU1HpoWw6vnzwi0EC-F5i2e6OJ-TQRU4X-sqEc0Nq3iV2vSpUqjJBfP-JKzr46GinRbMbSMpKNEmL57L7Nq3ZwoEKRww2Uu55wiqlBdnE"/></div>
+</div>
+</div>
+</section>
+<!-- Baños Section Placeholder -->
+<section class="w-full py-section-gap bg-surface-container-low relative overflow-hidden" id="banos">
+<div class="max-w-container-max mx-auto px-margin-mobile lg:px-margin-desktop text-center">
+<div class="w-20 h-20 mx-auto rounded-full bg-primary-fixed text-on-primary-fixed flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-[40px] font-light">bathtub</span>
+</div>
+<h2 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-on-surface mb-4">Renovación de Baños</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">Oasis de relajación. Optimizamos el espacio combinando estética moderna con la máxima funcionalidad.</p>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-8"><div class="bg-surface-container-lowest h-64 rounded-xl overflow-hidden border border-outline-variant/30"><img alt="Renovación de baño" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA-Z3i07LyNzuuLtAdmGxDng2BDbPCTCA7YksZaeIP1WzOUA22mxJD4T0d5Y3kNPwUHNEoUyFte4duI02yDbvlmyVU8itv1JAfvL85tSXJUk8bg91V7DVIlnU5m4Vm98euRGpB_Z0gFg64bb-HBctEYYVxpS2BzHs6fEBuWGcD8ByALcQ266-vuG76_2ZfTndKO04K1c-0i7nXbvMV8jJtNZOttq8K1Lbh-i-qsPlCmhH-SCBQO43sbtYPF37nLwQxoWUs"/></div><div class="bg-surface-container-lowest h-64 rounded-xl overflow-hidden border border-outline-variant/30"><img alt="Renovación de baño" class="w-full h-full object-cover object-center" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDvHAZ69ZlYJk722gUhAjpu07a2av16zDUle_V7Ed9EN_q_eZDp30XZnphjiIQfDcokTn2A0bsF6ymU2Sog7AjY9tzw12EFrKTXz-iy2tRMWx9S8yUCVdQoPp-gJlFM4Um4m8HBcb8CQx65zv-jHYSw-sL8w0t0up-09vOTJOxX7U4wLsOIAatxQcJKEvShsfkDIBx_KSp8R5fSpY-S5DgBt6NKf8CI2nhU3StPeSHxruZZSGD8j1Df-yLzxBLacpL4Cdc"/></div><div class="bg-surface-container-lowest h-64 rounded-xl border border-outline-variant/30 text-on-surface-variant font-label-md"><img alt="Renovación de baño" class="object-cover w-full h-full rounded-xl" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCWO4uqE_b2Q8RTpCN6lJXQTDkjQTgZDEEl5LFN-OhVSqveElplmaCN4bKhu9GKCz7SJiniMBBCRHxEiJwUxuxyQDJgeZPxRYYawRCJXUizIfXGMeu72Y-V0Yqorx0qlwlBwgiBDITjmsqg3GKcetKKsxEx8J1AtcOJcXB8PrwdmQJMUOBsRUvJomGeIOXWnTtPps1uNPPhMwKXybQuTnKK_oTQt1HaNJExcBYKpVwK28dBQXiFsWHdAHbI9rC4DCPhDM8"/></div></div></div>
+</section>
+<!-- Pintura Section Placeholder -->
+<section class="w-full py-section-gap bg-surface relative overflow-hidden" id="pintura">
+<div class="max-w-container-max mx-auto px-margin-mobile lg:px-margin-desktop text-center">
+<div class="w-20 h-20 mx-auto rounded-full bg-surface-container-highest text-on-surface flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-[40px] font-light">format_paint</span>
+</div>
+<h2 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-on-surface mb-4">Pintura y Acabados</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">El toque final que transforma. Técnicas decorativas, alisado de paredes y materiales de alta durabilidad.</p>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-8"><div class="bg-surface-container-lowest h-64 rounded-xl flex items-center justify-center border border-outline-variant/30 text-on-surface-variant font-label-md"><img alt="Trabajo de pintura y acabados" class="object-cover w-full h-full rounded-xl" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDdxQCIO8qbiyxMLAhlMsZht-SFdV88KifmqGn3RMD7fBcAglBf2m8kRqURqCVzqqh0N00rmO5LDJ5_JyPCOHQmA-DPBzXlzu3yL0RiKkFS_Fo9GFRrV1_OksPshLMqshrfkkUELHummC5ofBX8CS9dYXcAEnPv4r_MWhE_nSxnp4g_eLnp7TmE2ZiNqt5hy3hakSVrgcmmnkJz1d880Sp49Zj4yDnD1SqSVJuXjN7fYkr6f16Vfue8KuvQCZf25vNwifs"/></div><div class="bg-surface-container-lowest h-64 rounded-xl flex items-center justify-center border border-outline-variant/30 text-on-surface-variant font-label-md"><img alt="Trabajo de pintura y acabados" class="w-full h-full object-cover rounded-xl" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDqI7_HvUor_578HjqFdch4HLwg5gDvie3eAIGcmKs6jlF0dKtKN_hYfIUZsNIVk0lezDV530agVu17TwCYVJndVw0TV2GATuXQ76rz9h_IH5PfDqJrAkl7kGu2fljZPYxDtwBhGwkC3126GTJIieLL4MB6kvIse5251LmiPWZil9ZmJ9pH7CrzsyaqBlBv77TeqlLc3TXw9L_X62Zp1Q7t51gfaHA0s_nOZl3FjAxwTURy4Aiym11SInPYtsbQCw9EJZ8"/></div><div class="bg-surface-container-lowest h-64 rounded-xl flex items-center justify-center border border-outline-variant/30 text-on-surface-variant font-label-md"><img alt="Trabajo de pintura y acabados" class="w-full h-full object-cover rounded-xl" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAvgRXC6BBa3T8mXTHv5A9h3zBvfLSBz93F2IP6-6c3tfBj_xr_3SQhhP9ytA04cWyNoa316_dJMp6HQaR39ZG5cyQJ3sgn_V7VTJng_ZE1cnOAj6fsLED9CNwHkWGmdzgSzX1SicfK57W14z-9wdKFUs9vgSMZFE0nPOJybCcDlS0oUuBVzolxMEXA3PhqouEKWdEbgg0wmtuspAr_H0VBDH07-Gsq9wuMhDRVBGqevEq2fbUshczkKU4HfonSI-mTn6c"/></div></div></div>
+</section>
+<!-- Reseñas Section -->
+<!-- Proyectos Section Placeholder -->
+<section class="w-full py-section-gap bg-surface relative overflow-hidden" id="proyectos">
+<div class="max-w-container-max mx-auto px-margin-mobile lg:px-margin-desktop text-center">
+<div class="w-20 h-20 mx-auto rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-[40px] font-light">imagesmode</span>
+</div>
+<h2 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-on-surface mb-4">Nuestros Proyectos</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">Explore nuestro portafolio de proyectos completados y descubra la calidad de nuestros acabados.</p>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-8"><div class="bg-surface-container-lowest h-64 rounded-xl overflow-hidden border border-outline-variant/30"><img alt="Proyecto de reforma" class="w-full h-full object-cover rounded-xl" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDiPG9XIOt8b-flkmQDcdvEv68NhtROI22lxGp78CQTBBq-6oOabcpMs5eiL6WNneLv6pdauGR6Uu6iZFI-t3Y99Jpwr4XT427m3GdqqsK10eISZvcPTp80s9nalxlGMDMiPeFEFFN-swgSNAOc3eIeq4DQqyCNiYKiydgoM3erw69Z0m6L6hs4NTlsX85CgrWM-7EfSjPvcrPU9s_nTTv7-03aZ5Vcn0hY4mt5d6iUMLzgvn99ZyoNkSFKt6576bf8pFs"/></div><div class="bg-surface-container-lowest h-64 rounded-xl border border-outline-variant/30"><img alt="Proyecto de reforma" class="w-full h-full object-cover rounded-xl" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBHv8a4Z8SCvRGe7T6vNDWmVaUQHUZbxAyPeB-XY8SLIvmc2B_MIPpd6_sxBGGZn3GVKakdMo6pEvzXs8Uh08EJluAYofb-TZnnqS3ajvRUTfPGCJSme1KsPrHgS0QSWGCC-_bxz7So0DCSxjMHXR8AboLeMdlsSfYu9xzfNBsXhblq-FElsbdViM7UjCNg_oms_Ffm4ZJJwFmHItg7bTmhkGvLf-QugaUOQQ8uRdtIRJtT0Jt0RTeYSp4LBoQfIrXEJik"/></div><div class="bg-surface-container-lowest h-64 rounded-xl flex items-center justify-center border border-outline-variant/30 text-on-surface-variant font-label-md"><img alt="Proyecto de reforma" class="w-full h-full object-cover rounded-xl" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAjF9ZoNs0kIVFIPvXklXVir5zBjNJVuhZtbix3_gFJdQKvoU8odLYQ9-riYnNKxb3hKVi_u2GBqRY-4TwoFIZFwAAdHOuUeRh-bpJDNyhYbpCEAs0hFCDS36LZG_A9RJSXI1mDP9_id7oEiOFyQwZQO0wLWoSaQ12HU9vUyrtC-g5UoHPCbv6_dvfvgvyEQTbxf8J5DeNttk_2gBi9q9pSlArKM5H-FOfm5AnAV9F7Hr3RdnYA3c98CB1ZjQY3tROv_ns"/></div></div></div>
+</section>
+<section class="w-full py-section-gap bg-surface-container-low relative overflow-hidden" id="resenas">
+<div class="max-w-container-max mx-auto px-margin-mobile lg:px-margin-desktop">
+<div class="flex flex-col md:flex-row justify-between items-end gap-8 mb-12">
+<div class="flex flex-col items-center md:items-start text-center md:text-left">
+<div class="w-20 h-20 mx-auto md:mx-0 rounded-full bg-primary-fixed-dim text-on-primary-fixed flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-[40px] font-light">star_rate</span>
+</div>
+<h2 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-on-surface mb-4">Lo que dicen nuestros clientes</h2>
+<div class="flex flex-col md:flex-row items-center gap-2">
+<div class="flex gap-1 text-[#fbbc04]">
+<span class="material-symbols-outlined" style='font-variation-settings: "FILL" 1;'>star</span>
+<span class="material-symbols-outlined" style='font-variation-settings: "FILL" 1;'>star</span>
+<span class="material-symbols-outlined" style='font-variation-settings: "FILL" 1;'>star</span>
+<span class="material-symbols-outlined" style='font-variation-settings: "FILL" 1;'>star_half</span>
+<span class="material-symbols-outlined">star</span>
+</div>
+<p class="font-headline-sm text-headline-sm text-on-surface">3.7/5</p>
+<p class="font-body-md text-on-surface-variant">Basado en más de 120 opiniones comprobadas</p>
+</div>
+</div>
+<div class="hidden md:flex gap-4">
+<button aria-label="Anterior" class="w-12 h-12 rounded-full bg-surface-container-highest flex items-center justify-center text-on-surface-variant hover:bg-primary hover:text-on-primary transition-all" id="btn-prev">
+<span class="material-symbols-outlined">chevron_left</span>
+</button>
+<button aria-label="Siguiente" class="w-12 h-12 rounded-full bg-surface-container-highest flex items-center justify-center text-on-surface-variant hover:bg-primary hover:text-on-primary transition-all" id="btn-next">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</div>
+</div>
+<div class="relative">
+<div class="flex overflow-x-auto snap-x snap-mandatory gap-6 pb-8 hide-scrollbar flex-nowrap scroll-smooth" id="carousel-container">
+<!-- Card 1 -->
+<div class="min-w-[100%] md:min-w-[calc(50%-12px)] lg:min-w-[calc(33.333%-16px)] snap-start bg-surface-container-lowest rounded-2xl p-6 shadow-[0_4px_20px_rgba(26,43,60,0.04)] border border-outline-variant/20 flex flex-col gap-4 flex-shrink-0">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-secondary-container flex items-center justify-center text-on-secondary-container font-headline-sm">M</div>
+<div>
+<h4 class="font-label-md text-on-surface">María López</h4>
+<div class="flex gap-1 text-[#fbbc04] text-[16px]">
+<span class="material-symbols-outlined text-[16px]" style='font-variation-settings: "FILL" 1;'>star</span>
+<span class="material-symbols-outlined text-[16px]" style='font-variation-settings: "FILL" 1;'>star</span>
+<span class="material-symbols-outlined text-[16px]" style='font-variation-settings: "FILL" 1;'>star</span>
+<span class="material-symbols-outlined text-[16px]" style='font-variation-settings: "FILL" 1;'>star</span>
+<span class="material-symbols-outlined text-[16px]" style='font-variation-settings: "FILL" 1;'>star</span>
+</div>
+</div>
+</div>
+<p class="font-body-md text-on-surface-variant italic">"Increíble reforma de cocina. El equipo fue muy profesional, cumplieron con los plazos y los acabados son espectaculares. Totalmente recomendados."</p>
+</div>
+<!-- Card 2 -->
+<div class="min-w-[100%] md:min-w-[calc(50%-12px)] lg:min-w-[calc(33.333%-16px)] snap-start bg-surface-container-lowest rounded-2xl p-6 shadow-[0_4px_20px_rgba(26,43,60,0.04)] border border-outline-variant/20 flex flex-col gap-4 flex-shrink-0">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-primary-container flex items-center justify-center text-on-primary-container font-headline-sm">C</div>
+<div>
+<h4 class="font-label-md text-on-surface">Carlos Ruiz</h4>
+<div class="flex gap-1 text-[#fbbc04] text-[16px]">
+<span class="material-symbols-outlined text-[16px]" style='font-variation-settings: "FILL" 1;'>star</span>
+<span class="material-symbols-outlined text-[16px]" style='font-variation-settings: "FILL" 1;'>star</span>
+<span class="material-symbols-outlined text-[16px]" style='font-variation-settings: "FILL" 1;'>star</span>
+<span class="material-symbols-outlined text-[16px]" style='font-variation-settings: "FILL" 1;'>star</span>
+<span class="material-symbols-outlined text-[16px]" style='font-variation-settings: "FILL" 1;'>star</span>
+</div>
+</div>
+</div>
+<p class="font-body-md text-on-surface-variant italic">"Puntuales y profesionales con la pintura de todo nuestro piso. Muy limpios trabajando y nos asesoraron genial con los colores."</p>
+</div>
+<!-- Card 3 -->
+<div class="min-w-[100%] md:min-w-[calc(50%-12px)] lg:min-w-[calc(33.333%-16px)] snap-start bg-surface-container-lowest rounded-2xl p-6 shadow-[0_4px_20px_rgba(26,43,60,0.04)] border border-outline-variant/20 flex flex-col gap-4 flex-shrink-0">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-tertiary-container flex items-center justify-center text-on-tertiary-container font-headline-sm">L</div>
+<div>
+<h4 class="font-label-md text-on-surface">Laura Gómez</h4>
+<div class="flex gap-1 text-[#fbbc04] text-[16px]">
+<span class="material-symbols-outlined text-[16px]" style='font-variation-settings: "FILL" 1;'>star</span>
+<span class="material-symbols-outlined text-[16px]" style='font-variation-settings: "FILL" 1;'>star</span>
+<span class="material-symbols-outlined text-[16px]" style='font-variation-settings: "FILL" 1;'>star</span>
+<span class="material-symbols-outlined text-[16px]">star</span>
+<span class="material-symbols-outlined text-[16px]">star</span>
+</div>
+</div>
+</div>
+<p class="font-body-md text-on-surface-variant italic">"La reforma del baño quedó bien, aunque hubo un pequeño retraso con la entrega de materiales. El resultado final es de calidad."</p>
+</div>
+<!-- Card 4 -->
+<div class="min-w-[100%] md:min-w-[calc(50%-12px)] lg:min-w-[calc(33.333%-16px)] snap-start bg-surface-container-lowest rounded-2xl p-6 shadow-[0_4px_20px_rgba(26,43,60,0.04)] border border-outline-variant/20 flex flex-col gap-4 flex-shrink-0">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-secondary-container flex items-center justify-center text-on-secondary-container font-headline-sm">P</div>
+<div>
+<h4 class="font-label-md text-on-surface">Pablo Martín</h4>
+<div class="flex gap-1 text-[#fbbc04] text-[16px]">
+<span class="material-symbols-outlined text-[16px]" style='font-variation-settings: "FILL" 1;'>star</span>
+<span class="material-symbols-outlined text-[16px]" style='font-variation-settings: "FILL" 1;'>star</span>
+<span class="material-symbols-outlined text-[16px]">star</span>
+<span class="material-symbols-outlined text-[16px]">star</span>
+<span class="material-symbols-outlined text-[16px]">star</span>
+</div>
+</div>
+</div>
+<p class="font-body-md text-on-surface-variant italic">"El trabajo de pintura es excelente, pero la limpieza tras la obra podría haber sido más minuciosa. Profesionales recomendables con ese matiz."</p>
+</div>
+<!-- Card 5 -->
+<div class="min-w-[100%] md:min-w-[calc(50%-12px)] lg:min-w-[calc(33.333%-16px)] snap-start bg-surface-container-lowest rounded-2xl p-6 shadow-[0_4px_20px_rgba(26,43,60,0.04)] border border-outline-variant/20 flex flex-col gap-4 flex-shrink-0">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-primary-container flex items-center justify-center text-on-primary-container font-headline-sm">A</div>
+<div>
+<h4 class="font-label-md text-on-surface">Ana Sánchez</h4>
+<div class="flex gap-1 text-[#fbbc04] text-[16px]">
+<span class="material-symbols-outlined text-[16px]" style='font-variation-settings: "FILL" 1;'>star</span>
+<span class="material-symbols-outlined text-[16px]" style='font-variation-settings: "FILL" 1;'>star</span>
+<span class="material-symbols-outlined text-[16px]" style='font-variation-settings: "FILL" 1;'>star</span>
+<span class="material-symbols-outlined text-[16px]" style='font-variation-settings: "FILL" 1;'>star</span>
+<span class="material-symbols-outlined text-[16px]" style='font-variation-settings: "FILL" 1;'>star_half</span>
+</div>
+</div>
+</div>
+<p class="font-body-md text-on-surface-variant italic">"Nos hicieron un presupuesto muy detallado y sin sorpresas. La reforma de la cocina ha sido rápida y el resultado es precioso. Muy recomendables."</p>
+</div>
+<!-- Card 6 -->
+<div class="min-w-[100%] md:min-w-[calc(50%-12px)] lg:min-w-[calc(33.333%-16px)] snap-start bg-surface-container-lowest rounded-2xl p-6 shadow-[0_4px_20px_rgba(26,43,60,0.04)] border border-outline-variant/20 flex flex-col gap-4 flex-shrink-0">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-tertiary-container flex items-center justify-center text-on-tertiary-container font-headline-sm">D</div>
+<div>
+<h4 class="font-label-md text-on-surface">David Fernández</h4>
+<div class="flex gap-1 text-[#fbbc04] text-[16px]">
+<span class="material-symbols-outlined text-[16px]" style='font-variation-settings: "FILL" 1;'>star</span>
+<span class="material-symbols-outlined text-[16px]" style='font-variation-settings: "FILL" 1;'>star</span>
+<span class="material-symbols-outlined text-[16px]" style='font-variation-settings: "FILL" 1;'>star</span>
+<span class="material-symbols-outlined text-[16px]" style='font-variation-settings: "FILL" 1;'>star</span>
+<span class="material-symbols-outlined text-[16px]" style='font-variation-settings: "FILL" 1;'>star</span>
+</div>
+</div>
+</div>
+<p class="font-body-md text-on-surface-variant italic">"Grandes profesionales. Se encargaron de cambiar el suelo de todo el piso y pintar. Rápido, limpio y un acabado perfecto. Volveremos a contar con ellos."</p>
+</div>
+</div>
+</div>
+<div class="flex justify-center gap-2 mt-4" id="carousel-dots">
+<!-- Dots will be generated here via JS -->
+</div>
+<div class="flex md:hidden justify-center gap-4 mt-6">
+<button aria-label="Anterior" class="w-12 h-12 rounded-full bg-surface-container-highest flex items-center justify-center text-on-surface-variant hover:bg-primary hover:text-on-primary transition-all" id="btn-prev-mobile">
+<span class="material-symbols-outlined">chevron_left</span>
+</button>
+<button aria-label="Siguiente" class="w-12 h-12 rounded-full bg-surface-container-highest flex items-center justify-center text-on-surface-variant hover:bg-primary hover:text-on-primary transition-all" id="btn-next-mobile">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</div>
+</div>
+</section>
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const container = document.getElementById('carousel-container');
+    const dotsContainer = document.getElementById('carousel-dots');
+    const cards = container.children;
+    const numCards = cards.length;
+    
+    // Generate dots
+    for (let i = 0; i < numCards; i++) {
+      const dot = document.createElement('div');
+      dot.className = `w-2 h-2 rounded-full transition-all duration-300 ${i === 0 ? 'bg-primary w-6' : 'bg-surface-dim'}`;
+      dotsContainer.appendChild(dot);
+    }
+    
+    const dots = dotsContainer.children;
+    
+    const updateDots = () => {
+      const scrollPosition = container.scrollLeft;
+      const cardWidth = container.offsetWidth; // approximate width to snap point
+      
+      // Calculate which card is currently in view (index)
+      // This is a rough estimation based on scroll position.
+      let currentIndex = Math.round(scrollPosition / cards[0].offsetWidth);
+      
+      // Ensure index is within bounds
+      currentIndex = Math.max(0, Math.min(currentIndex, numCards - 1));
+
+      for (let i = 0; i < numCards; i++) {
+        if (i === currentIndex) {
+          dots[i].className = 'w-6 h-2 rounded-full bg-primary transition-all duration-300';
+        } else {
+          dots[i].className = 'w-2 h-2 rounded-full bg-surface-dim transition-all duration-300';
+        }
+      }
+    };
+    
+    container.addEventListener('scroll', () => {
+      // Use requestAnimationFrame for smoother updates if needed, 
+      // but a simple event listener is usually fine for this.
+      updateDots();
+    });
+
+    const scrollByAmount = (direction) => {
+      const cardWidth = cards[0].offsetWidth + 24; // width + gap
+      container.scrollBy({ left: direction * cardWidth, behavior: 'smooth' });
+    };
+
+    const attachClickEvents = (prevId, nextId) => {
+      const prevBtn = document.getElementById(prevId);
+      const nextBtn = document.getElementById(nextId);
+      
+      if(prevBtn) prevBtn.addEventListener('click', () => scrollByAmount(-1));
+      if(nextBtn) nextBtn.addEventListener('click', () => scrollByAmount(1));
+    }
+
+    attachClickEvents('btn-prev', 'btn-next');
+    attachClickEvents('btn-prev-mobile', 'btn-next-mobile');
+    
+    // Initial update
+    updateDots();
+  });
+</script>
+<!-- Contact Form Section -->
+<section class="w-full py-section-gap bg-surface-container-low relative overflow-hidden" id="contacto">
+<div class="max-w-container-max mx-auto px-margin-mobile lg:px-margin-desktop flex flex-col md:flex-row gap-12">
+<div class="md:w-1/2">
+<h2 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-on-surface mb-4">Solicite su Presupuesto</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-6">Déjenos sus datos y nos pondremos en contacto con usted en menos de 48 horas.</p>
+<div class="inline-block bg-primary-fixed text-on-primary-fixed px-4 py-2 rounded-full font-label-md text-label-md mb-8">
+        ¡Presupuesto 100% gratuito y sin compromiso!
+      </div>
+<div class="flex flex-col gap-4">
+<div class="flex items-center gap-4 text-on-surface-variant">
+<span class="material-symbols-outlined text-primary">call</span>
+<span class="font-body-md">+34 645 685 633</span>
+</div>
+<div class="flex items-center gap-4 text-on-surface-variant">
+<span class="material-symbols-outlined text-primary">mail</span>
+<span class="font-body-md">reformashhr@gmail.com</span>
+</div>
+</div>
+</div>
+<div class="md:w-1/2 bg-surface-container-lowest p-8 rounded-2xl shadow-sm border border-outline-variant/20">
+<form class="flex flex-col gap-6" onsubmit="event.preventDefault(); const email = 'reformashhr@gmail.com'; alert('¡Gracias! Su solicitud ha sido enviada correctamente a ' + email + '. Nos pondremos en contacto con usted en menos de 48 horas.'); this.reset();">
+<div class="flex flex-col gap-2">
+<label class="font-label-md text-label-md text-on-surface" for="name">Nombre</label>
+<input class="w-full px-4 py-3 rounded-lg border border-outline-variant focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary bg-surface" id="name" placeholder="Su nombre completo" required="true" type="text"/>
+</div>
+<div class="flex flex-col md:flex-row gap-6">
+<div class="flex flex-col gap-2 w-full">
+<label class="font-label-md text-label-md text-on-surface" for="email">Email</label>
+<input class="w-full px-4 py-3 rounded-lg border border-outline-variant focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary bg-surface" id="email" placeholder="su@email.com" required="true" type="email"/>
+</div>
+<div class="flex flex-col gap-2 w-full">
+<label class="font-label-md text-label-md text-on-surface" for="phone">Teléfono</label>
+<input class="w-full px-4 py-3 rounded-lg border border-outline-variant focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary bg-surface" id="phone" placeholder="Su número de teléfono" required="true" type="tel"/>
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<label class="font-label-md text-label-md text-on-surface" for="message">Mensaje</label>
+<textarea class="w-full px-4 py-3 rounded-lg border border-outline-variant focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary bg-surface min-h-[120px]" id="message" placeholder="Cuéntenos sobre su proyecto..." required="true"></textarea>
+</div>
+<button class="bg-primary text-on-primary px-8 py-4 rounded-DEFAULT font-label-md text-label-md uppercase tracking-wider hover:bg-primary-container transition-all shadow-md w-full" type="submit">ENVIAR SOLICITUD</button>
+</form>
+</div>
+</div>
+</section>
+</div></main><footer class="w-full bg-surface-container pt-section-gap pb-12 border-t border-outline-variant/30"><div class="max-w-container-max mx-auto px-margin-mobile lg:px-margin-desktop"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16"><div class="flex flex-col gap-6"><p class="font-body-md text-on-surface-variant">Especialistas en transformar hogares en Barcelona. Calidad, compromiso y pasión en cada reforma.</p><div class="flex gap-4"><a class="w-10 h-10 rounded-full bg-surface-container-highest flex items-center justify-center text-on-surface-variant hover:bg-primary hover:text-on-primary transition-all" href="#"><span class="material-symbols-outlined">share</span></a><a class="w-10 h-10 rounded-full bg-surface-container-highest flex items-center justify-center text-on-surface-variant hover:bg-primary hover:text-on-primary transition-all" href="#"><span class="material-symbols-outlined">photo_camera</span></a><a class="w-10 h-10 rounded-full bg-surface-container-highest flex items-center justify-center text-on-surface-variant hover:bg-primary hover:text-on-primary transition-all" href="#"><span class="material-symbols-outlined">play_circle</span></a></div></div><div class="flex flex-col gap-4"><h4 class="font-headline-sm text-headline-sm text-on-surface mb-2">Servicios</h4><ul class="flex flex-col gap-3"><li class=""><a class="font-body-md text-on-surface-variant hover:text-primary transition-colors cursor-pointer" href="#reformas">Reformas Integrales</a></li><li class=""><a class="font-body-md text-on-surface-variant hover:text-primary transition-colors cursor-pointer" href="#cocinas">Reformas de Cocinas</a></li><li class=""><a class="font-body-md text-on-surface-variant hover:text-primary transition-colors cursor-pointer" href="#banos">Reformas de Baños</a></li><li class=""><a class="font-body-md text-on-surface-variant hover:text-primary transition-colors cursor-pointer" href="#pintura">Trabajos de Pintura</a></li><li class=""><a class="font-body-md text-on-surface-variant hover:text-primary transition-colors cursor-pointer" href="#resenas">Reseñas</a></li></ul></div><div class="flex flex-col gap-4"><h4 class="font-headline-sm text-headline-sm text-on-surface mb-2">Contacto</h4><div class="flex items-start gap-3"><span class="material-symbols-outlined text-primary">location_on</span><span class="font-body-md text-on-surface-variant"><div class="">Carrer de Puigcerdà, 249</div><div class="">Barcelona, 08020</div><div class="">España</div></span></div><div class="flex items-center gap-3"><span class="material-symbols-outlined text-primary">call</span><span class="font-body-md text-on-surface-variant">+34 645 685 633</span></div><div class="flex items-center gap-3"><span class="material-symbols-outlined text-primary">mail</span><span class="font-body-md text-on-surface-variant">reformashhr@gmail.com</span></div></div><div class="bg-tertiary-container p-6 rounded-lg flex flex-col gap-4 shadow-xl"><h4 class="font-headline-sm text-headline-sm text-on-tertiary-container">Presupuesto Gratis</h4><p class="font-body-md text-on-tertiary-container/90">Reciba una estimación personalizada en menos de 48 horas.</p><a class="bg-on-tertiary-container text-tertiary-container py-3 rounded-full font-label-md text-label-md uppercase tracking-wider hover:bg-surface transition-all text-center" href="#contacto">Solicitar ahora</a></div></div><div class="pt-8 border-t border-outline-variant/50 flex flex-col md:flex-row justify-between items-center gap-6"><p class="text-label-md font-label-md text-on-surface-variant/70">© 2024 HHR Reformas Barcelona. Todos los derechos reservados.</p><div class="flex gap-8"><a class="text-label-md font-label-md text-on-surface-variant/70 hover:text-primary transition-colors" href="#">Aviso Legal</a><a class="text-label-md font-label-md text-on-surface-variant/70 hover:text-primary transition-colors" href="#">Privacidad</a><a class="text-label-md font-label-md text-on-surface-variant/70 hover:text-primary transition-colors" href="#">Cookies</a></div></div></div></footer><a class="fixed bottom-8 right-8 z-[60] bg-[#25D366] text-white w-16 h-16 rounded-full flex items-center justify-center shadow-2xl hover:scale-110 transition-transform animate-[bounce-subtle_3s_infinite]" href="https://wa.me/34645685633"><span class="material-symbols-outlined text-[32px]">chat</span></a>
+</body></html>
